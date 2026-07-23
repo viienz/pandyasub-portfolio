@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #f6f7eb;
+  --color-terracotta: #e94f37;
+  --color-gunmetal: #393e41;
+  --color-gunmetal-light: #4a5054;
+  --font-sans: var(--font-inter);
+  --font-space: var(--font-space);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-gunmetal);
+    color: var(--color-ivory);
+    font-family: var(--font-sans);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
