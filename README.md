@@ -2,7 +2,7 @@
 
 A personal portfolio website showcasing my work as an Informatics student with a focus on Software Development and a strong interest in QA & Cybersecurity. Built with a motion-first, minimalist dark theme, this site presents 4 featured projects spanning web development, mobile development, and game development — each paired with the testing and quality practices behind them.
 
-🔗 **Live site:** _coming soon_
+🔗 **Live site:** https://pandyasub-portfolio.vercel.app/
 
 ---
 
