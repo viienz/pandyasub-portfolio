@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PandyaSub — Personal Portfolio Website
 
-## Getting Started
+A personal portfolio website showcasing my work as an Informatics student with a focus on Software Development and a strong interest in QA & Cybersecurity. Built with a motion-first, minimalist dark theme, this site presents 4 featured projects spanning web development, mobile development, and game development — each paired with the testing and quality practices behind them.
 
-First, run the development server:
+🔗 **Live site:** _coming soon_
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Overview
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Role:** Informatics student at Universitas Islam Indonesia (UII), Yogyakarta
+- **Focus:** Software Development, with a growing specialization in QA & Cybersecurity
+- **Goal:** Long-term aspiration to become a SOC Analyst
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This portfolio highlights 4 featured projects:
+- **JadwalMain** — Sports field booking web system *(in development)*
+- **NgajiYuk** — Offline-first Android Quran reading habit tracker
+- **MindCraft** — Multi-role online course platform with AI chatbot
+- **Kurir Kilat** — 2D stealth adventure game (Unity)
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🛠️ Tech Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Layer | Tech |
+|---    |   ---|
+| Framework | Next.js (App Router) |
+| Styling | Tailwind CSS |
+| Animation | Framer Motion, View Transitions API |
+| Icons | Lucide Icons |
+| Deployment | Vercel |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🎨 Design System
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Theme:** Fiery Arctic Midnight
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Color | Hex | Role |
+|---|---|---|
+| Ivory | `#f6f7eb` | Primary text |
+| Fiery Terracotta | `#e94f37` | Accent / CTA |
+| Gunmetal | `#393e41` | Background |
+
+---
+
+## 📬 Contact
+
+- Email: devinsubarkah@gmailcom
+- LinkedIn: linkedin.com/in/devinpandya
+- GitHub: [@viienz](https://github.com/viienz)
+
+---
+
+## 📄 License
+This project is for personal portfolio use.

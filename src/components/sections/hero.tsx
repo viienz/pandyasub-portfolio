@@ -2,6 +2,8 @@
 
 import { Button } from "../ui/button";
 import { FadeIn } from "../ui/fade-in";
+import { Container } from "../ui/container";
+import Image from "next/image";
 
 export function Hero() {
   return (
@@ -9,12 +11,12 @@ export function Hero() {
       {/* Subtle grid pattern background */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#f6f7eb0a_1px,transparent_1px),linear-gradient(to_bottom,#f6f7eb0a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_50%,#000_70%,transparent_100%)]" />
 
-      <div className="container max-w-7xl mx-auto px-6 relative flex flex-col">
+      <Container className="relative flex flex-col">
         
         {/* Tagline */}
         <FadeIn delay={0.1} className="relative z-40 mb-4 md:mb-6">
           <span className="text-terracotta font-medium tracking-wider text-lg md:text-xl flex items-center gap-2 font-space">
-          Hi, I'm Nuell as a
+            Hi, I'm Pandya Subarkah as a
           </span>
         </FadeIn>
 
@@ -25,24 +27,30 @@ export function Hero() {
           </h1>
         </FadeIn>
         
-        {/* Headline Line 2: Outline (In Front of Photo) */}
-        <FadeIn delay={0.4} direction="right" className="relative z-30 -mt-2 md:-mt-6">
+        {/* Headline Line 2: Outline (Behind Photo) */}
+        <FadeIn delay={0.4} direction="right" className="relative z-20 -mt-2 md:-mt-6">
           <h1 className="font-space font-bold uppercase leading-[0.9] tracking-tighter text-[16vw] md:text-[130px] lg:text-[160px] xl:text-[190px] text-transparent [-webkit-text-stroke:2px_var(--color-ivory)] md:[-webkit-text-stroke:3px_var(--color-ivory)] m-0 p-0 ml-0 md:ml-32 lg:ml-48">
             DEVELOPER
           </h1>
         </FadeIn>
 
-        {/* Photo - Flow on mobile, Absolute on Desktop (Between Line 1 & Line 2) */}
+        {/* Photo - Cutout with transparent bg, flowing naturally on mobile, absolute on desktop */}
         <FadeIn 
           delay={0.6} 
           direction="up"
-          className="relative md:absolute md:right-6 lg:right-12 md:top-[5%] lg:top-0 w-full sm:w-[80%] mx-auto md:w-[380px] lg:w-[460px] aspect-[3/4] z-20 mt-8 md:mt-0 pointer-events-none"
+          className="relative md:absolute md:right-0 lg:right-12 md:bottom-0 lg:bottom-[-5%] md:top-auto w-[85%] sm:w-[70%] mx-auto md:w-[420px] lg:w-[500px] aspect-[4/5] z-30 mt-8 md:mt-0 pointer-events-none"
         >
-          <div className="w-full h-full rounded-3xl overflow-hidden border border-ivory/10 bg-gunmetal-light/30 relative shadow-2xl backdrop-blur-sm">
-            <div className="absolute inset-0 flex items-center justify-center text-ivory/20 font-space text-lg">
-              Portrait Placeholder
-            </div>
-            <div className="absolute inset-0 bg-gradient-to-t from-gunmetal via-transparent to-transparent opacity-80" />
+          <div className="w-full h-full relative flex items-end">
+            <Image
+              src="/images/formal1.png"
+              alt="Nuell - Software Developer"
+              fill
+              className="object-contain object-bottom drop-shadow-2xl"
+              priority
+            />
+            {/* Subtle vignette/shadow to blend the bottom edge with Gunmetal background */}
+            <div className="absolute bottom-0 left-0 right-0 h-1/3 bg-gradient-to-t from-gunmetal via-gunmetal/60 to-transparent z-10" />
+            <div className="absolute -bottom-10 left-1/2 -translate-x-1/2 w-3/4 h-20 bg-gunmetal blur-2xl z-0" />
           </div>
         </FadeIn>
 
@@ -65,7 +73,7 @@ export function Hero() {
         </div>
 
 
-      </div>
+      </Container>
     </section>
   );
 }

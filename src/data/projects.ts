@@ -8,6 +8,8 @@ export interface Project {
   highlights: string;
   demoUrl?: string;
   githubUrl?: string;
+  imageUrl?: string;
+  inDevelopment?: boolean;
 }
 
 export const projects: Project[] = [
@@ -23,7 +25,9 @@ export const projects: Project[] = [
       "Riwayat booking & status",
       "Dashboard admin (statistik, kelola lapangan, kelola booking, data user)"
     ],
-    highlights: "Diuji dengan Black Box Testing (Equivalence Partitioning, Boundary Value Analysis, State Transition Testing, All Pair Testing, Fuzzing) mencakup 6 modul fungsional. Dilengkapi automated testing dengan Playwright (Python, Page Object Model, pytest), serta eksplorasi security testing (Burp Suite, sqlmap)."
+    highlights: "Diuji dengan Black Box Testing (Equivalence Partitioning, Boundary Value Analysis, State Transition Testing, All Pair Testing, Fuzzing) mencakup 6 modul fungsional. Dilengkapi automated testing dengan Playwright (Python, Page Object Model, pytest), serta eksplorasi security testing (Burp Suite, sqlmap).",
+    inDevelopment: true,
+    githubUrl: "https://github.com/viienz/JadwalMain"
   },
   {
     slug: "ngajiyuk",
@@ -39,20 +43,28 @@ export const projects: Project[] = [
       "Analytics (weekly graph, activity heatmap)",
       "Header dinamis sesuai waktu sholat"
     ],
-    highlights: "Arsitektur Hybrid Offline-First — Room Database sebagai single source of truth di klien, auto-sync ke Firestore via background worker saat koneksi tersedia. UI layer hanya observe data lokal, tidak pernah request langsung ke cloud."
+    highlights: "Arsitektur Hybrid Offline-First — Room Database sebagai single source of truth di klien, auto-sync ke Firestore via background worker saat koneksi tersedia. UI layer hanya observe data lokal, tidak pernah request langsung ke cloud.",
+    imageUrl: "/images/ngajiyuk.png",
+    demoUrl: "https://www.youtube.com/watch?v=diu2Gm5COqM",
+    githubUrl: "https://github.com/viienz/NgajiTime"
   },
   {
     slug: "mindcraft",
     title: "MindCraft",
     tagline: "Multi-role online course management platform",
-    badges: ["PHP", "MySQL"],
-    overview: "Sistem manajemen kursus online dengan 3 role berbeda (Mentor, Mentee, Admin), dilengkapi fitur transaksi pembayaran.",
+    badges: ["PHP Native", "MySQL", "HTML", "CSS", "JavaScript"],
+    overview: "MindCraft is a web-based online learning platform with a freemium system, enabling mentors to create modular courses while mentees learn according to their interests. The platform emphasizes two-way interaction between mentors and mentees, supported by an AI chatbot and comprehensive analytics for every user role.",
     keyFeatures: [
-      "Registrasi & dashboard terpisah untuk mentor/mentee",
-      "Login admin dengan akses kelola sistem",
-      "Form pembayaran dengan pencatatan otomatis ke tabel transactions"
+      "Freemium course access with modular course creation for mentors",
+      "AI-powered chatbot (\"MindBot\") for personalized course recommendations",
+      "Two-way interaction between mentors and mentees",
+      "Analytics dashboard available for all roles (mentee, mentor, admin)",
+      "Payment/transaction flow for course enrollment"
     ],
-    highlights: "Desain sistem dengan 3 role, permission, dan flow yang berbeda dalam satu platform terintegrasi."
+    highlights: "Designed and built as a 4-person team project for an Informatics coursework at UII. My role focused on backend development and integrating the AI chatbot (MindBot) into the platform — from connecting the chatbot logic to the backend system to ensuring it delivers relevant course recommendations to users.",
+    imageUrl: "/images/mindcraft.png",
+    demoUrl: "https://www.youtube.com/watch?v=MWNLwo9uU10",
+    githubUrl: "https://github.com/viienz/MindCraft-Project"
   },
   {
     slug: "kurir-kilat",
@@ -65,6 +77,9 @@ export const projects: Project[] = [
       "Sistem ekonomi in-game",
       "Audio adaptif (musik santai/panik sesuai situasi)"
     ],
-    highlights: "Proyek tim (3 orang) untuk mata kuliah Pengembangan Game. Kontribusi pribadi: seluruh aset visual pixel art (karakter, tilemap desa, environment, animasi), desain UI (Main Menu, Pause Menu, Settings, Dialog System), kontribusi ke gameplay mechanic & integrasi audio adaptif, serta testing & debugging hingga build final (.exe)."
+    highlights: "Proyek tim (3 orang) untuk mata kuliah Pengembangan Game. Kontribusi pribadi: seluruh aset visual pixel art (karakter, tilemap desa, environment, animasi), desain UI (Main Menu, Pause Menu, Settings, Dialog System), kontribusi ke gameplay mechanic & integrasi audio adaptif, serta testing & debugging hingga build final (.exe).",
+    imageUrl: "/images/kurirkilat.png",
+    demoUrl: "https://www.youtube.com/watch?v=cBv1NiED6Jg",
+    githubUrl: "https://github.com/viienz/Kurir-kilat"
   }
 ];

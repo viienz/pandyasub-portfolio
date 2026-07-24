@@ -8,6 +8,8 @@ interface ButtonProps extends HTMLMotionProps<"button"> {
   variant?: "primary" | "secondary";
   className?: string;
   href?: string;
+  target?: string;
+  rel?: string;
   children: React.ReactNode;
 }
 

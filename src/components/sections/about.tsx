@@ -1,11 +1,12 @@
 import { SectionHeading } from "../ui/section-heading";
 import { FadeIn } from "../ui/fade-in";
+import { Container } from "../ui/container";
 import { FaGraduationCap, FaAward, FaCertificate } from "react-icons/fa";
 
 export function About() {
   return (
     <section id="about" className="py-24 relative">
-      <div className="container mx-auto px-6 max-w-6xl">
+      <Container>
         <FadeIn>
           <SectionHeading title="About Me" />
         </FadeIn>
@@ -14,21 +15,26 @@ export function About() {
           
           {/* Left Column: Photo */}
           <FadeIn delay={0.2} direction="right" className="w-full md:w-2/3 lg:w-5/12 flex justify-center lg:justify-start">
-             <div className="relative w-full aspect-square max-w-[400px]">
-                {/* Organic shape border/backdrop */}
-                <div className="absolute inset-0 bg-terracotta rounded-[30%_70%_70%_30%/30%_30%_70%_70%] opacity-20 blur-2xl" />
+             <div className="relative w-full aspect-[4/5] max-w-[360px] mx-auto lg:mx-0 mt-8 lg:mt-0">
+                {/* Decorative Glow - offset slightly and larger */}
+                <div className="absolute -inset-4 md:-inset-8 bg-terracotta rounded-full opacity-15 blur-3xl translate-x-4 translate-y-4" />
                 
-                {/* Photo container with duotone effect */}
-                <div className="absolute inset-4 rounded-2xl overflow-hidden border border-terracotta/30 bg-gunmetal-light relative group shadow-xl">
+                {/* Decorative Offset Border */}
+                <div className="absolute inset-0 border-2 border-terracotta/50 rounded-tl-[48px] rounded-br-[48px] rounded-tr-xl rounded-bl-xl translate-x-4 translate-y-4 -z-10 transition-transform duration-500 group-hover:translate-x-2 group-hover:translate-y-2" />
+
+                {/* Photo container with asymmetric border radius */}
+                <div className="absolute inset-0 rounded-tl-[48px] rounded-br-[48px] rounded-tr-xl rounded-bl-xl overflow-hidden bg-gunmetal-light relative group shadow-2xl">
                   
-                  {/* The actual image placeholder */}
-                  <div className="absolute inset-0 flex items-center justify-center font-space text-ivory/50">
-                    Candid Photo Placeholder
-                  </div>
+                  {/* The actual image */}
+                  <img
+                    src="/images/formal3.png"
+                    alt="Nuell - About Me"
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
                   
-                  {/* Duotone Overlay Effect using blend mode */}
-                  <div className="absolute inset-0 bg-terracotta mix-blend-color opacity-30 transition-opacity duration-500 group-hover:opacity-10" />
-                  <div className="absolute inset-0 bg-gunmetal mix-blend-multiply opacity-50 transition-opacity duration-500 group-hover:opacity-20" />
+                  {/* Light Tint Overlay (Subtle 15-20% opacity) */}
+                  <div className="absolute inset-0 bg-gunmetal/20 transition-opacity duration-500 group-hover:opacity-0 pointer-events-none" />
+                  <div className="absolute inset-0 bg-terracotta/15 mix-blend-overlay transition-opacity duration-500 group-hover:opacity-0 pointer-events-none" />
                   
                 </div>
              </div>
@@ -40,7 +46,7 @@ export function About() {
             {/* About Text */}
             <div className="prose prose-invert prose-lg max-w-none text-ivory/80 mb-12">
               <p className="leading-relaxed">
-                I'm an Informatics student at Universitas Islam Indonesia (UII), Yogyakarta, with academic focus spanning software testing, digital forensics, and mobile/web development. My career direction leans toward QA and cybersecurity, with a long-term goal of becoming a SOC Analyst.
+              I'm an Informatics student at Universitas Islam Indonesia (UII), Yogyakarta, with a strong interest in software development, quality assurance, and cybersecurity. I enjoy turning ideas into functional applications while ensuring they are reliable and secure. My long-term aspiration is to become a SOC Analyst, and I'm building that foundation through hands-on projects across mobile, web, and testing.
               </p>
             </div>
 
@@ -73,10 +79,10 @@ export function About() {
                   </div>
                   <div>
                     <p className="text-ivory font-medium text-lg leading-tight">
-                      Cisco Networking Academy (NetAcad)
+                    Junior Cybersecurity Analyst Career Path
                     </p>
                     <p className="text-ivory/60 text-sm mt-1.5">
-                      Junior Cybersecurity Analyst Career Path — Certification
+                    by Cisco Networking Academy (NetAcad)
                     </p>
                   </div>
                 </li>
@@ -87,10 +93,10 @@ export function About() {
                   </div>
                   <div>
                     <p className="text-ivory font-medium text-lg leading-tight">
-                      Additional online courses
+                    AI Mini Camp led by Dicoding
                     </p>
                     <p className="text-ivory/40 text-sm mt-1.5 italic">
-                      placeholder — will be updated manually with specific course names
+                    Dicoding Indonesia
                     </p>
                   </div>
                 </li>
@@ -99,7 +105,7 @@ export function About() {
             
           </FadeIn>
         </div>
-      </div>
+      </Container>
     </section>
   );
 }

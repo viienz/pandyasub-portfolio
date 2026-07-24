@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { AnimatePresence, motion } from "framer-motion";
+import { Container } from "@/components/ui/container";
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -34,7 +35,7 @@ export function Navbar() {
           : "bg-transparent py-6"
       )}
     >
-      <div className="container mx-auto px-6 max-w-6xl flex items-center justify-between">
+      <Container className="flex items-center justify-between">
         <Link href="/" className="font-space font-bold text-2xl tracking-widest text-ivory hover:text-terracotta transition-colors">
           PandyaSub
         </Link>
@@ -60,7 +61,7 @@ export function Navbar() {
         >
           {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
-      </div>
+      </Container>
 
       {/* Mobile Nav */}
       <AnimatePresence>
